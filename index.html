@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Enter the world of Shinobi — gaming, friendship, and community.">
+  <title>SHINOBI — The World of Shinobi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .extra-section{padding:100px 8%;background:#080808}
+    .extra-title{margin-bottom:45px}
+    .extra-title h2{font-size:clamp(30px,5vw,48px);margin-top:12px}
+    .extra-title h2 span{color:var(--red)}
+    .staff-grid,.server-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .staff-card,.server-card{background:#101010;border:1px solid rgba(255,255,255,.12);padding:30px 22px;text-align:center;transition:.25s}
+    .staff-card:hover,.server-card:hover{border-color:var(--red);transform:translateY(-5px)}
+    .staff-icon,.server-icon{font-size:35px;color:var(--red);margin-bottom:18px}
+    .staff-card h3,.server-card h3{font-size:14px;letter-spacing:1px;margin-bottom:12px}
+    .staff-card p,.server-card p{font-family:'Vazirmatn',sans-serif;color:#999;font-size:12px;line-height:2;overflow-wrap:anywhere}
+    .staff-id{font-size:10px!important;color:#777!important;margin-top:10px}
+    .server-actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:20px}
+    .small-action{border:1px solid var(--red);padding:10px 13px;font-size:9px;letter-spacing:1px;color:white;background:transparent;cursor:pointer}
+    .small-action:hover{background:var(--red)}
+    .server-value{color:#eee!important}
+    .section-tag{color:var(--red)}
+    @media(max-width:750px){.staff-grid,.server-grid{grid-template-columns:1fr}.extra-section{padding:75px 7%}}
+  </style>
+</head>
+
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="page-noise" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Shinobi home">
+      <span class="brand-mark">⛩</span><span>SHINOBI</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a href="#community">Community</a>
+      <a href="#rules">Rules</a>
+      <a href="#staff">Staff</a>
+      <a href="#server">Server Info</a>
+      <a href="#management">Message</a>
+      <a href="#creator">Creator</a>
+      <a class="nav-join" href="#join">Join Us <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-content reveal">
+        <div class="eyebrow"><span class="pulse"></span> A COMMUNITY BUILT TOGETHER</div>
+        <div class="torii">⛩</div>
+        <p class="hero-kicker">WELCOME TO THE WORLD OF</p>
+        <h1>SHINO<span>BI</span></h1>
+        <p class="hero-copy">More than a server. A place to play, connect, and make memories.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#join">JOIN THE COMMUNITY <span>↗</span></a>
+          <a class="button button-ghost" href="#about">DISCOVER SHINOBI <span>↓</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span> FRIENDSHIP · GAMING · FAMILY · RESPECT</div>
+      </div>
+      <div class="hero-side-label">EST. BY THE COMMUNITY</div>
+      <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="intro section" id="about">
+      <div class="section-heading reveal">
+        <p class="section-tag">01 / WHO WE ARE</p>
+        <h2>ONE WORLD.<br><span>COUNTLESS CONNECTIONS.</span></h2>
+      </div>
+      <div class="intro-layout">
+        <div class="intro-symbol reveal"><span>⛩</span><i>SHINOBI</i></div>
+        <div class="intro-text reveal">
+          <p class="lead">Welcome to <strong>Shinobi</strong> — a community where everyone has a place.</p>
+          <p>We bring people together through games, conversations, shared moments, and new friendships. Whether you want to meet new people, find teammates, or simply hang out, your story can begin here.</p>
+          <p class="persian" dir="rtl">شینوبی فقط یک سرور نیست؛ دنیایی برای رفاقت، بازی، احترام و ساختن خاطرات جدید است.</p>
+          <a class="text-link" href="#join">BECOME PART OF THE STORY <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="features section" id="features">
+      <div class="section-heading centered reveal">
+        <p class="section-tag">02 / THE SHINOBI WAY</p>
+        <h2>WHAT MAKES US <span>SHINOBI</span></h2>
+        <p class="section-subtitle">A place for good games, great people, and unforgettable moments.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card reveal"><div class="feature-icon">⌁</div><p class="card-number">01</p><h3>GAMING</h3><p>Find teammates, discover games, and enjoy playing together.</p><span class="card-bottom">PLAY TOGETHER ↗</span></article>
+        <article class="feature-card reveal"><div class="feature-icon">◎</div><p class="card-number">02</p><h3>FRIENDSHIP</h3><p>Meet new people, start conversations, and build real friendships.</p><span class="card-bottom">MEET YOUR PEOPLE ↗</span></article>
+        <article class="feature-card reveal"><div class="feature-icon">⌂</div><p class="card-number">03</p><h3>FAMILY</h3><p>Be part of a welcoming community where everyone matters.</p><span class="card-bottom">YOU BELONG HERE ↗</span></article>
+        <article class="feature-card reveal"><div class="feature-icon">✦</div><p class="card-number">04</p><h3>RESPECT</h3><p>Keep the atmosphere friendly, fair, and welcoming for everyone.</p><span class="card-bottom">RESPECT EVERYONE ↗</span></article>
+      </div>
+    </section>
+
+    <section class="community section" id="community">
+      <div class="community-panel reveal">
+        <div class="community-copy">
+          <p class="section-tag">03 / OUR COMMUNITY</p>
+          <h2>YOUR NEXT<br><span>ADVENTURE</span><br>STARTS HERE.</h2>
+          <p>Jump into conversations, join game nights, meet new friends, and make your time online more memorable.</p>
+          <a class="button button-primary" href="#join">FIND YOUR PLACE <span>↗</span></a>
+        </div>
+        <div class="community-art" aria-hidden="true">
+          <div class="red-ring ring-one"></div><div class="red-ring ring-two"></div>
+          <div class="art-torii">⛩</div><div class="art-word">絆</div>
+          <div class="art-caption">THE BOND THAT CONNECTS US</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="rules section" id="rules">
+      <div class="section-heading reveal">
+        <p class="section-tag">04 / THE CODE</p>
+        <h2>OUR COMMUNITY<br><span>RULES</span></h2>
+        <p class="section-subtitle">A great community starts with respect. Help us keep Shinobi welcoming for everyone.</p>
+      </div>
+      <div class="rules-list">
+        <div class="rule reveal"><span>01</span><div><h3>RESPECT EVERYONE</h3><p>Treat all members with kindness. Harassment and discrimination are not welcome.</p></div><b>↗</b></div>
+        <div class="rule reveal"><span>02</span><div><h3>KEEP IT FRIENDLY</h3><p>Keep chats and voice channels comfortable and appropriate for the community.</p></div><b>↗</b></div>
+        <div class="rule reveal"><span>03</span><div><h3>NO SPAM OR DISRUPTION</h3><p>Avoid spam, flooding, and behavior that disrupts other members.</p></div><b>↗</b></div>
+        <div class="rule reveal"><span>04</span><div><h3>FOLLOW STAFF GUIDANCE</h3><p>Listen to moderators and use the right channels if you need help.</p></div><b>↗</b></div>
+        <div class="rule reveal"><span>05</span><div><h3>PROTECT PRIVACY</h3><p>Never share another person's private information without permission.</p></div><b>↗</b></div>
+      </div>
+      <p class="rules-note">Please check the full and current rules inside our Discord server.</p>
+    </section>
+
+    <section class="extra-section" id="staff">
+      <div class="extra-title reveal">
+        <p class="section-tag">05 / THE LEADERS</p>
+        <h2>SHINOBI <span>STAFF TEAM</span></h2>
+      </div>
+      <div class="staff-grid">
+        <article class="staff-card reveal">
+          <div class="staff-icon">⛩</div>
+          <h3>HOKAGE</h3>
+          <p>Server Leader</p>
+          <p class="staff-id">Discord ID: 1415328942897889290</p>
+        </article>
+        <article class="staff-card reveal">
+          <div class="staff-icon">✦</div>
+          <h3>HOKAGE ADVISOR</h3>
+          <p>Leadership Advisor</p>
+          <p class="staff-id">Discord ID: 1033014765867520030</p>
+        </article>
+        <article class="staff-card reveal">
+          <div class="staff-icon">忍</div>
+          <h3>LEGENDARY SANNIN</h3>
+          <p>Shinobi Staff</p>
+          <p class="staff-id">Discord ID: 638285548158713856</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="extra-section" id="server" style="background:#0b0b0b">
+      <div class="extra-title reveal">
+        <p class="section-tag">06 / CONNECT WITH US</p>
+        <h2>SERVER <span>INFORMATION</span></h2>
+      </div>
+      <div class="server-grid">
+        <article class="server-card reveal">
+          <div class="server-icon">◈</div>
+          <h3>DISCORD SERVER</h3>
+          <p class="server-value" id="discord-address">discord.gg/2hU2eF6Ge</p>
+          <div class="server-actions">
+            <a class="small-action" href="https://discord.gg/2hU2eF6Ge" target="_blank" rel="noopener noreferrer">JOIN SERVER ↗</a>
+            <button class="small-action copy-button" data-copy="https://discord.gg/2hU2eF6Ge">COPY LINK</button>
+          </div>
+        </article>
+        <article class="server-card reveal">
+          <div class="server-icon">⌘</div>
+          <h3>TEAMSPEAK SERVER</h3>
+          <p class="server-value" id="teamspeak-address">5.57.39.100:12253</p>
+          <div class="server-actions">
+            <a class="small-action" href="ts3server://5.57.39.100:12253">CONNECT ↗</a>
+            <button class="small-action copy-button" data-copy="5.57.39.100:12253">COPY IP</button>
+          </div>
+        </article>
+        <article class="server-card reveal">
+          <div class="server-icon">⌂</div>
+          <h3>OFFICIAL WEBSITE</h3>
+          <p class="server-value">sykobazofficial.github.io</p>
+          <div class="server-actions">
+            <a class="small-action" href="https://sykobazofficial.github.io/Shinobi/" target="_blank" rel="noopener noreferrer">OPEN WEBSITE ↗</a>
+            <button class="small-action copy-button" data-copy="https://sykobazofficial.github.io/Shinobi/">COPY URL</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="management section" id="management">
+      <div class="management-inner reveal">
+        <p class="section-tag">07 / A MESSAGE FROM THE TEAM</p>
+        <div class="management-mark">✦</div>
+        <h2>A MESSAGE FROM<br><span>MANAGEMENT TEAM</span></h2>
+        <p class="management-message" dir="auto">
+          شینوبی با حضور و همراهی شما معنا پیدا می‌کنه. اینجا قراره کنار هم بازی کنیم،
+          دوست‌های تازه پیدا کنیم و خاطره‌های خوبی بسازیم. از تک‌تک اعضایی که بخشی از
+          این مسیر هستن ممنونیم. به دنیای شینوبی خوش اومدید؛ اینجا هرکسی می‌تونه عضوی
+          از یک جمع دوستانه و محترم باشه.
+        </p>
+        <p class="management-sign">WITH RESPECT, <span>SHINOBI MANAGEMENT TEAM</span></p>
+      </div>
+    </section>
+
+    <section class="creator section" id="creator">
+      <div class="creator-card reveal">
+        <p class="section-tag">08 / THE FOUNDER</p>
+        <div class="creator-symbol">⛩</div>
+        <p class="creator-role">CREATOR & HOKAGE</p>
+        <h2>SYKO<span>BAZ</span></h2>
+        <p class="creator-handle">@javdanegi</p>
+        <div class="creator-line"></div>
+        <p class="creator-caption">THE VISION BEHIND SHINOBI</p>
+      </div>
+    </section>
+
+    <section class="join section" id="join">
+      <div class="join-inner reveal">
+        <p class="section-tag">09 / YOUR STORY STARTS NOW</p>
+        <div class="join-torii">⛩</div>
+        <h2>READY TO JOIN<br><span>SHINOBI?</span></h2>
+        <p>Meet your people. Find your team. Become part of the community.</p>
+        <a class="button button-primary button-large" id="discord-link" href="https://discord.gg/2hU2eF6Ge" target="_blank" rel="noopener noreferrer">JOIN OUR DISCORD <span>↗</span></a>
+        <div class="invite-text">discord.gg/2hU2eF6Ge</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">⛩</span><span>SHINOBI</span></a>
+    <p>CREATED BY SYKOBAZ · @javdanegi</p>
+    <a href="#top" class="back-top">BACK TO TOP ↑</a>
+    <small>© <span id="year"></span> SHINOBI COMMUNITY. MADE FOR THE COMMUNITY.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
